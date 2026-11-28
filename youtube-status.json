@@ -11,6 +11,26 @@
       "actual_end": null
     },
     {
+      "id": "t-aM95ImF_s",
+      "title": "【P5R/ペルソナ5ザ・ロイヤル】完全初見🔰私はあいつを倒さなきゃ気が済まない！🔥✊ ※ネタバレ注意⌇#2【憂井うめ/＃新人Vtuber】",
+      "url": "https://www.youtube.com/watch?v=t-aM95ImF_s",
+      "image": "https://i.ytimg.com/vi/t-aM95ImF_s/hqdefault.jpg?v=6b0a8569",
+      "status": "upcoming",
+      "scheduled_start": "2026-12-02T11:30:00Z",
+      "actual_start": null,
+      "actual_end": null
+    },
+    {
+      "id": "njRqCNUbRJQ",
+      "title": "【#ADDONZERO】βサーバーの街をのんびり見て回ろう👀⌇#1【憂井うめ/＃新人Vtuber】",
+      "url": "https://www.youtube.com/watch?v=njRqCNUbRJQ",
+      "image": "https://i.ytimg.com/vi/njRqCNUbRJQ/hqdefault.jpg?v=6b0abafe",
+      "status": "completed",
+      "scheduled_start": "2026-11-28T11:45:00Z",
+      "actual_start": "2026-11-28T11:36:42Z",
+      "actual_end": "2026-11-28T19:18:08Z"
+    },
+    {
       "id": "-RL3SJyjab4",
       "title": "【P5R/ペルソナ5ザ・ロイヤル】完全初見🔰で神ゲームをプレイしていく！! ※ネタバレ注意⌇#1【憂井うめ/＃新人Vtuber】",
       "url": "https://www.youtube.com/watch?v=-RL3SJyjab4",
@@ -59,19 +79,11 @@
       "scheduled_start": "2026-11-18T11:30:00Z",
       "actual_start": "2026-11-18T11:30:02Z",
       "actual_end": "2026-11-18T14:24:47Z"
-    },
-    {
-      "id": "4geNP5NtyEk",
-      "title": "【雑談】話題の恋愛判定シートで愛を語る！💜【憂井うめ/＃新人Vtuber】",
-      "url": "https://www.youtube.com/watch?v=4geNP5NtyEk",
-      "image": "https://i.ytimg.com/vi/4geNP5NtyEk/hqdefault.jpg",
-      "status": "completed",
-      "scheduled_start": "2026-11-15T11:30:00Z",
-      "actual_start": "2026-11-15T11:30:34Z",
-      "actual_end": "2026-11-15T14:49:50Z"
     }
   ],
   "statuses": {
+    "njRqCNUbRJQ": "completed",
+    "t-aM95ImF_s": "upcoming",
     "YQVyfPNMQA8": "upcoming",
     "-RL3SJyjab4": "completed",
     "G4Qrc7T9HfY": "completed",
@@ -86,5 +98,5 @@
     "fyzG1KcuX68": "completed",
     "IdX_6Ik-gJs": "completed"
   },
-  "updated_at": "2026-11-28T07:37:09.822452+00:00"
+  "updated_at": "2026-11-28T19:55:32.584198+00:00"
 }
