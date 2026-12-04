@@ -4,11 +4,11 @@
       "id": "t-aM95ImF_s",
       "title": "【P5R/ペルソナ5ザ・ロイヤル】完全初見🔰私はあいつを倒さなきゃ気が済まない！🔥✊ ※ネタバレ注意⌇#2【憂井うめ/＃新人Vtuber】",
       "url": "https://www.youtube.com/watch?v=t-aM95ImF_s",
-      "image": "https://i.ytimg.com/vi/t-aM95ImF_s/hqdefault.jpg?v=6b0a8569",
-      "status": "upcoming",
-      "scheduled_start": "2026-12-02T11:30:00Z",
-      "actual_start": null,
-      "actual_end": null
+      "image": "https://i.ytimg.com/vi/t-aM95ImF_s/hqdefault.jpg",
+      "status": "completed",
+      "scheduled_start": "2026-12-03T11:00:00Z",
+      "actual_start": "2026-12-03T10:59:57Z",
+      "actual_end": "2026-12-03T13:49:06Z"
     },
     {
       "id": "YQVyfPNMQA8",
@@ -59,22 +59,12 @@
       "scheduled_start": "2026-11-22T14:30:00Z",
       "actual_start": "2026-11-22T14:27:09Z",
       "actual_end": "2026-11-22T16:09:51Z"
-    },
-    {
-      "id": "QVCUxF1rze8",
-      "title": "【パルワールド】新拠点の内装と農園作りを進めるよ！⌇#30【憂井うめ/＃新人Vtuber】",
-      "url": "https://www.youtube.com/watch?v=QVCUxF1rze8",
-      "image": "https://i.ytimg.com/vi/QVCUxF1rze8/hqdefault.jpg",
-      "status": "completed",
-      "scheduled_start": "2026-11-22T11:30:00Z",
-      "actual_start": "2026-11-22T11:30:20Z",
-      "actual_end": "2026-11-22T14:21:58Z"
     }
   ],
   "statuses": {
+    "t-aM95ImF_s": "completed",
     "YQVyfPNMQA8": "completed",
     "njRqCNUbRJQ": "completed",
-    "t-aM95ImF_s": "upcoming",
     "-RL3SJyjab4": "completed",
     "G4Qrc7T9HfY": "completed",
     "1efjkFY3ZnM": "completed",
@@ -88,5 +78,5 @@
     "fyzG1KcuX68": "completed",
     "IdX_6Ik-gJs": "completed"
   },
-  "updated_at": "2026-12-03T07:00:22.669344+00:00"
+  "updated_at": "2026-12-04T07:50:01.773320+00:00"
 }
