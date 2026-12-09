@@ -11,6 +11,16 @@
       "actual_end": null
     },
     {
+      "id": "9HQTEgrolog",
+      "title": "【OUTLIER】NPCに擬態して鬼を欺け！爆笑ゲームをコラボでプレイ！【憂井うめ/＃新人Vtuber】",
+      "url": "https://www.youtube.com/watch?v=9HQTEgrolog",
+      "image": "https://i.ytimg.com/vi/9HQTEgrolog/hqdefault.jpg?v=6b193a9d",
+      "status": "completed",
+      "scheduled_start": "2026-12-09T12:00:00Z",
+      "actual_start": "2026-12-09T12:35:48Z",
+      "actual_end": "2026-12-09T14:02:05Z"
+    },
+    {
       "id": "t-aM95ImF_s",
       "title": "【P5R/ペルソナ5ザ・ロイヤル】完全初見🔰私はあいつを倒さなきゃ気が済まない！🔥✊ ※ネタバレ注意⌇#2【憂井うめ/＃新人Vtuber】",
       "url": "https://www.youtube.com/watch?v=t-aM95ImF_s",
@@ -59,19 +69,10 @@
       "scheduled_start": "2026-11-25T11:30:00Z",
       "actual_start": "2026-11-25T11:30:01Z",
       "actual_end": "2026-11-25T14:15:23Z"
-    },
-    {
-      "id": "1efjkFY3ZnM",
-      "title": "【パルワールド】新拠点の内装と農園作りを進めるよ！⌇#30　2枠目【憂井うめ/＃新人Vtuber】",
-      "url": "https://www.youtube.com/watch?v=1efjkFY3ZnM",
-      "image": "https://i.ytimg.com/vi/1efjkFY3ZnM/hqdefault.jpg",
-      "status": "completed",
-      "scheduled_start": "2026-11-22T14:30:00Z",
-      "actual_start": "2026-11-22T14:27:09Z",
-      "actual_end": "2026-11-22T16:09:51Z"
     }
   ],
   "statuses": {
+    "9HQTEgrolog": "completed",
     "kiYg9g_h8QI": "upcoming",
     "t-aM95ImF_s": "completed",
     "YQVyfPNMQA8": "completed",
@@ -87,5 +88,5 @@
     "WzB3wNPXX3U": "completed",
     "r_jzKUVFsSI": "completed"
   },
-  "updated_at": "2026-12-09T03:40:21.802130+00:00"
+  "updated_at": "2026-12-09T20:41:50.571058+00:00"
 }
