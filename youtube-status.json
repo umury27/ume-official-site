@@ -11,6 +11,16 @@
       "actual_end": null
     },
     {
+      "id": "SWTe-wlKREE",
+      "title": "【OUTLIER】お酒飲みながらNPCに擬態する！踊りたい衝動を抑えて勝利をつかむ🔥※参加ok【憂井うめ/＃新人Vtuber】",
+      "url": "https://www.youtube.com/watch?v=SWTe-wlKREE",
+      "image": "https://i.ytimg.com/vi/SWTe-wlKREE/hqdefault.jpg?v=6b228e9c",
+      "status": "upcoming",
+      "scheduled_start": "2026-12-19T11:00:00Z",
+      "actual_start": null,
+      "actual_end": null
+    },
+    {
       "id": "uuzxepnNuwk",
       "title": "【パルワールド】Side by Sideアプデver1.1が来たぞ～！パルスキンも増えてるらしい！⌇#32【憂井うめ/＃新人Vtuber】",
       "url": "https://www.youtube.com/watch?v=uuzxepnNuwk",
@@ -72,6 +82,7 @@
     }
   ],
   "statuses": {
+    "SWTe-wlKREE": "upcoming",
     "uuzxepnNuwk": "completed",
     "9HQTEgrolog": "completed",
     "kiYg9g_h8QI": "upcoming",
@@ -82,8 +93,7 @@
     "G4Qrc7T9HfY": "completed",
     "1efjkFY3ZnM": "completed",
     "QVCUxF1rze8": "completed",
-    "DR7EbPvDkvc": "completed",
-    "4geNP5NtyEk": "completed"
+    "DR7EbPvDkvc": "completed"
   },
-  "updated_at": "2026-12-16T05:52:40.855306+00:00"
+  "updated_at": "2026-12-16T17:03:29.286783+00:00"
 }
