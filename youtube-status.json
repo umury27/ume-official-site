@@ -1,16 +1,6 @@
 {
   "streams": [
     {
-      "id": "uuzxepnNuwk",
-      "title": "【パルワールド】Side by Sideアプデver1.1が来たぞ～！パルスキンも増えてるらしい！⌇#32【憂井うめ/＃新人Vtuber】",
-      "url": "https://www.youtube.com/watch?v=uuzxepnNuwk",
-      "image": "https://i.ytimg.com/vi/uuzxepnNuwk/hqdefault.jpg?v=6b1e8cf6",
-      "status": "upcoming",
-      "scheduled_start": "2026-12-15T11:30:00Z",
-      "actual_start": null,
-      "actual_end": null
-    },
-    {
       "id": "kiYg9g_h8QI",
       "title": "【P5R/ペルソナ5ザ・ロイヤル】完全初見🔰お城攻略！鴨志田の心はどこにある！？ ※ネタバレ注意⌇#3【憂井うめ/＃新人Vtuber】",
       "url": "https://www.youtube.com/watch?v=kiYg9g_h8QI",
@@ -19,6 +9,16 @@
       "scheduled_start": "2026-12-17T11:30:00Z",
       "actual_start": null,
       "actual_end": null
+    },
+    {
+      "id": "uuzxepnNuwk",
+      "title": "【パルワールド】Side by Sideアプデver1.1が来たぞ～！パルスキンも増えてるらしい！⌇#32【憂井うめ/＃新人Vtuber】",
+      "url": "https://www.youtube.com/watch?v=uuzxepnNuwk",
+      "image": "https://i.ytimg.com/vi/uuzxepnNuwk/hqdefault.jpg",
+      "status": "completed",
+      "scheduled_start": "2026-12-15T11:30:00Z",
+      "actual_start": "2026-12-15T11:29:55Z",
+      "actual_end": "2026-12-15T14:32:51Z"
     },
     {
       "id": "9HQTEgrolog",
@@ -69,20 +69,10 @@
       "scheduled_start": "2026-11-27T11:00:00Z",
       "actual_start": "2026-11-27T11:00:06Z",
       "actual_end": "2026-11-27T17:05:27Z"
-    },
-    {
-      "id": "G4Qrc7T9HfY",
-      "title": "【パルワールド】推しパルをでっかくする！配合する準備していくよ✨🥚⌇#31【憂井うめ/＃新人Vtuber】",
-      "url": "https://www.youtube.com/watch?v=G4Qrc7T9HfY",
-      "image": "https://i.ytimg.com/vi/G4Qrc7T9HfY/hqdefault.jpg",
-      "status": "completed",
-      "scheduled_start": "2026-11-25T11:30:00Z",
-      "actual_start": "2026-11-25T11:30:01Z",
-      "actual_end": "2026-11-25T14:15:23Z"
     }
   ],
   "statuses": {
-    "uuzxepnNuwk": "upcoming",
+    "uuzxepnNuwk": "completed",
     "9HQTEgrolog": "completed",
     "kiYg9g_h8QI": "upcoming",
     "t-aM95ImF_s": "completed",
@@ -93,8 +83,7 @@
     "1efjkFY3ZnM": "completed",
     "QVCUxF1rze8": "completed",
     "DR7EbPvDkvc": "completed",
-    "4geNP5NtyEk": "completed",
-    "ZDfINHXqv38": "completed"
+    "4geNP5NtyEk": "completed"
   },
-  "updated_at": "2026-12-15T09:59:12.651096+00:00"
+  "updated_at": "2026-12-16T05:52:40.855306+00:00"
 }
