@@ -1,16 +1,6 @@
 {
   "streams": [
     {
-      "id": "kiYg9g_h8QI",
-      "title": "【P5R/ペルソナ5ザ・ロイヤル】完全初見🔰お城攻略！鴨志田の心はどこにある！？ ※ネタバレ注意⌇#3【憂井うめ/＃新人Vtuber】",
-      "url": "https://www.youtube.com/watch?v=kiYg9g_h8QI",
-      "image": "https://i.ytimg.com/vi/kiYg9g_h8QI/hqdefault.jpg?v=6b1e8d75",
-      "status": "live",
-      "scheduled_start": "2026-12-17T11:30:00Z",
-      "actual_start": "2026-12-17T11:30:03Z",
-      "actual_end": null
-    },
-    {
       "id": "SWTe-wlKREE",
       "title": "【OUTLIER】お酒飲みながらNPCに擬態する！踊りたい衝動を抑えて勝利をつかむ🔥※参加ok【憂井うめ/＃新人Vtuber】",
       "url": "https://www.youtube.com/watch?v=SWTe-wlKREE",
@@ -19,6 +9,16 @@
       "scheduled_start": "2026-12-19T11:00:00Z",
       "actual_start": null,
       "actual_end": null
+    },
+    {
+      "id": "kiYg9g_h8QI",
+      "title": "【P5R/ペルソナ5ザ・ロイヤル】完全初見🔰お城攻略！鴨志田の心はどこにある！？ ※ネタバレ注意⌇#3【憂井うめ/＃新人Vtuber】",
+      "url": "https://www.youtube.com/watch?v=kiYg9g_h8QI",
+      "image": "https://i.ytimg.com/vi/kiYg9g_h8QI/hqdefault.jpg",
+      "status": "completed",
+      "scheduled_start": "2026-12-17T11:30:00Z",
+      "actual_start": "2026-12-17T11:30:03Z",
+      "actual_end": "2026-12-17T14:32:03Z"
     },
     {
       "id": "uuzxepnNuwk",
@@ -69,20 +69,10 @@
       "scheduled_start": "2026-11-28T11:45:00Z",
       "actual_start": "2026-11-28T11:36:42Z",
       "actual_end": "2026-11-28T19:18:08Z"
-    },
-    {
-      "id": "-RL3SJyjab4",
-      "title": "【P5R/ペルソナ5ザ・ロイヤル】完全初見🔰で神ゲームをプレイしていく！! ※ネタバレ注意⌇#1【憂井うめ/＃新人Vtuber】",
-      "url": "https://www.youtube.com/watch?v=-RL3SJyjab4",
-      "image": "https://i.ytimg.com/vi/-RL3SJyjab4/hqdefault.jpg",
-      "status": "completed",
-      "scheduled_start": "2026-11-27T11:00:00Z",
-      "actual_start": "2026-11-27T11:00:06Z",
-      "actual_end": "2026-11-27T17:05:27Z"
     }
   ],
   "statuses": {
-    "kiYg9g_h8QI": "live",
+    "kiYg9g_h8QI": "completed",
     "SWTe-wlKREE": "upcoming",
     "uuzxepnNuwk": "completed",
     "9HQTEgrolog": "completed",
@@ -95,5 +85,5 @@
     "QVCUxF1rze8": "completed",
     "DR7EbPvDkvc": "completed"
   },
-  "updated_at": "2026-12-17T12:51:57.730579+00:00"
+  "updated_at": "2026-12-17T21:58:34.826661+00:00"
 }
