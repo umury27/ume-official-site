@@ -4,11 +4,11 @@
       "id": "SWTe-wlKREE",
       "title": "【OUTLIER】お酒飲みながらNPCに擬態する！踊りたい衝動を抑えて勝利をつかむ🔥※参加ok【憂井うめ/＃新人Vtuber】",
       "url": "https://www.youtube.com/watch?v=SWTe-wlKREE",
-      "image": "https://i.ytimg.com/vi/SWTe-wlKREE/hqdefault.jpg?v=6b228e9c",
-      "status": "live",
+      "image": "https://i.ytimg.com/vi/SWTe-wlKREE/hqdefault.jpg",
+      "status": "completed",
       "scheduled_start": "2026-12-19T11:00:00Z",
       "actual_start": "2026-12-19T11:01:33Z",
-      "actual_end": null
+      "actual_end": "2026-12-19T13:19:36Z"
     },
     {
       "id": "kiYg9g_h8QI",
@@ -59,20 +59,10 @@
       "scheduled_start": "2026-11-30T11:30:00Z",
       "actual_start": "2026-11-30T11:31:04Z",
       "actual_end": "2026-11-30T12:42:22Z"
-    },
-    {
-      "id": "njRqCNUbRJQ",
-      "title": "【#ADDONZERO】βサーバーの街をのんびり見て回ろう👀⌇#1【憂井うめ/＃新人Vtuber】",
-      "url": "https://www.youtube.com/watch?v=njRqCNUbRJQ",
-      "image": "https://i.ytimg.com/vi/njRqCNUbRJQ/hqdefault.jpg",
-      "status": "completed",
-      "scheduled_start": "2026-11-28T11:45:00Z",
-      "actual_start": "2026-11-28T11:36:42Z",
-      "actual_end": "2026-11-28T19:18:08Z"
     }
   ],
   "statuses": {
-    "SWTe-wlKREE": "live",
+    "SWTe-wlKREE": "completed",
     "kiYg9g_h8QI": "completed",
     "uuzxepnNuwk": "completed",
     "9HQTEgrolog": "completed",
@@ -84,5 +74,5 @@
     "1efjkFY3ZnM": "completed",
     "QVCUxF1rze8": "completed"
   },
-  "updated_at": "2026-12-19T11:54:07.933437+00:00"
+  "updated_at": "2026-12-19T16:56:15.496259+00:00"
 }
