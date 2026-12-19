@@ -5,9 +5,9 @@
       "title": "【OUTLIER】お酒飲みながらNPCに擬態する！踊りたい衝動を抑えて勝利をつかむ🔥※参加ok【憂井うめ/＃新人Vtuber】",
       "url": "https://www.youtube.com/watch?v=SWTe-wlKREE",
       "image": "https://i.ytimg.com/vi/SWTe-wlKREE/hqdefault.jpg?v=6b228e9c",
-      "status": "upcoming",
+      "status": "live",
       "scheduled_start": "2026-12-19T11:00:00Z",
-      "actual_start": null,
+      "actual_start": "2026-12-19T11:01:33Z",
       "actual_end": null
     },
     {
@@ -72,8 +72,8 @@
     }
   ],
   "statuses": {
+    "SWTe-wlKREE": "live",
     "kiYg9g_h8QI": "completed",
-    "SWTe-wlKREE": "upcoming",
     "uuzxepnNuwk": "completed",
     "9HQTEgrolog": "completed",
     "t-aM95ImF_s": "completed",
@@ -82,8 +82,7 @@
     "-RL3SJyjab4": "completed",
     "G4Qrc7T9HfY": "completed",
     "1efjkFY3ZnM": "completed",
-    "QVCUxF1rze8": "completed",
-    "DR7EbPvDkvc": "completed"
+    "QVCUxF1rze8": "completed"
   },
-  "updated_at": "2026-12-19T04:58:22.962098+00:00"
+  "updated_at": "2026-12-19T11:54:07.933437+00:00"
 }
