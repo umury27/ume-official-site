@@ -5,9 +5,9 @@
       "title": "【パルワールド】アプデ新要素！塔ボスを仲間にするミッション解放の旅🍂⌇#33【憂井うめ/＃新人Vtuber】",
       "url": "https://www.youtube.com/watch?v=b4ukSd9fyls",
       "image": "https://i.ytimg.com/vi/b4ukSd9fyls/hqdefault.jpg?v=6b27c4e2",
-      "status": "upcoming",
+      "status": "live",
       "scheduled_start": "2026-12-22T11:30:00Z",
-      "actual_start": null,
+      "actual_start": "2026-12-22T11:30:09Z",
       "actual_end": null
     },
     {
@@ -92,9 +92,9 @@
     }
   ],
   "statuses": {
+    "b4ukSd9fyls": "live",
     "BO_0kBnsVHk": "upcoming",
     "cOu9iCbramo": "upcoming",
-    "b4ukSd9fyls": "upcoming",
     "SWTe-wlKREE": "completed",
     "kiYg9g_h8QI": "completed",
     "uuzxepnNuwk": "completed",
@@ -107,5 +107,5 @@
     "1efjkFY3ZnM": "completed",
     "QVCUxF1rze8": "completed"
   },
-  "updated_at": "2026-12-22T00:25:20.376955+00:00"
+  "updated_at": "2026-12-22T13:52:10.199791+00:00"
 }
