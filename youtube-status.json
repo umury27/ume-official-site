@@ -6,7 +6,7 @@
       "url": "https://www.youtube.com/watch?v=BO_0kBnsVHk",
       "image": "https://i.ytimg.com/vi/BO_0kBnsVHk/hqdefault.jpg?v=6b27c7c6",
       "status": "upcoming",
-      "scheduled_start": "2026-12-24T11:30:00Z",
+      "scheduled_start": "2026-12-24T11:00:00Z",
       "actual_start": null,
       "actual_end": null
     },
@@ -93,8 +93,7 @@
     "YQVyfPNMQA8": "completed",
     "njRqCNUbRJQ": "completed",
     "-RL3SJyjab4": "completed",
-    "G4Qrc7T9HfY": "completed",
-    "1efjkFY3ZnM": "completed"
+    "G4Qrc7T9HfY": "completed"
   },
-  "updated_at": "2026-12-23T13:36:22.198651+00:00"
+  "updated_at": "2026-12-23T22:50:27.145620+00:00"
 }
