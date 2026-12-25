@@ -4,11 +4,11 @@
       "id": "cOu9iCbramo",
       "title": "【P5R/ペルソナ5ザ・ロイヤル】完全初見🔰クリスマスだけども！今日こそ鴨志田の心を盗んでみせる！✊ ※ネタバレ注意⌇#4【憂井うめ/＃新人Vtuber】",
       "url": "https://www.youtube.com/watch?v=cOu9iCbramo",
-      "image": "https://i.ytimg.com/vi/cOu9iCbramo/hqdefault.jpg?v=6b27c5e0",
-      "status": "live",
+      "image": "https://i.ytimg.com/vi/cOu9iCbramo/hqdefault.jpg",
+      "status": "completed",
       "scheduled_start": "2026-12-25T11:30:00Z",
       "actual_start": "2026-12-25T11:30:08Z",
-      "actual_end": null
+      "actual_end": "2026-12-25T15:42:03Z"
     },
     {
       "id": "BO_0kBnsVHk",
@@ -59,20 +59,10 @@
       "scheduled_start": "2026-12-15T11:30:00Z",
       "actual_start": "2026-12-15T11:29:55Z",
       "actual_end": "2026-12-15T14:32:51Z"
-    },
-    {
-      "id": "9HQTEgrolog",
-      "title": "【OUTLIER】NPCに擬態して鬼を欺け！爆笑ゲームをコラボでプレイ！【憂井うめ/＃新人Vtuber】",
-      "url": "https://www.youtube.com/watch?v=9HQTEgrolog",
-      "image": "https://i.ytimg.com/vi/9HQTEgrolog/hqdefault.jpg",
-      "status": "completed",
-      "scheduled_start": "2026-12-09T12:00:00Z",
-      "actual_start": "2026-12-09T12:35:48Z",
-      "actual_end": "2026-12-09T14:02:05Z"
     }
   ],
   "statuses": {
-    "cOu9iCbramo": "live",
+    "cOu9iCbramo": "completed",
     "BO_0kBnsVHk": "completed",
     "b4ukSd9fyls": "completed",
     "SWTe-wlKREE": "completed",
@@ -85,5 +75,5 @@
     "-RL3SJyjab4": "completed",
     "G4Qrc7T9HfY": "completed"
   },
-  "updated_at": "2026-12-25T13:34:01.141823+00:00"
+  "updated_at": "2026-12-25T22:46:35.863743+00:00"
 }
