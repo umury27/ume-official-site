@@ -1,6 +1,16 @@
 {
   "streams": [
     {
+      "id": "IKO5nlAmGHo",
+      "title": "【雑談】2026納めておこう！一緒にお話ししよう👀【憂井うめ/＃新人Vtuber】",
+      "url": "https://www.youtube.com/watch?v=IKO5nlAmGHo",
+      "image": "https://i.ytimg.com/vi/IKO5nlAmGHo/hqdefault.jpg?v=6b3250ae",
+      "status": "upcoming",
+      "scheduled_start": "2026-12-29T11:30:00Z",
+      "actual_start": null,
+      "actual_end": null
+    },
+    {
       "id": "cOu9iCbramo",
       "title": "【P5R/ペルソナ5ザ・ロイヤル】完全初見🔰クリスマスだけども！今日こそ鴨志田の心を盗んでみせる！✊ ※ネタバレ注意⌇#4【憂井うめ/＃新人Vtuber】",
       "url": "https://www.youtube.com/watch?v=cOu9iCbramo",
@@ -62,6 +72,7 @@
     }
   ],
   "statuses": {
+    "IKO5nlAmGHo": "upcoming",
     "cOu9iCbramo": "completed",
     "BO_0kBnsVHk": "completed",
     "b4ukSd9fyls": "completed",
@@ -71,8 +82,7 @@
     "9HQTEgrolog": "completed",
     "t-aM95ImF_s": "completed",
     "YQVyfPNMQA8": "completed",
-    "njRqCNUbRJQ": "completed",
-    "-RL3SJyjab4": "completed"
+    "njRqCNUbRJQ": "completed"
   },
-  "updated_at": "2026-12-28T06:06:14.537522+00:00"
+  "updated_at": "2026-12-28T16:22:58.255967+00:00"
 }
